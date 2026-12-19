@@ -29,12 +29,8 @@ A sleek, dark-themed desktop application that converts images into live, customi
 
 ## Preview
 
-<!-- TODO: Replace placeholders with actual captures of the running application -->
-![ASCII Art Studio Screenshot](docs/screenshot-placeholder.png)
-*Placeholder: Main studio window showing the dark toolbar, live sliders, and true-black ASCII canvas.*
-
-![ASCII Art Studio Demo](docs/demo-placeholder.gif)
-*Placeholder: Short demo GIF showing drag-and-drop loading, live slider adjustments, and color mode switching.*
+![ASCII Art Studio Main Window](docs/studio-main.png)
+*Main studio window showing the dark toolbar, live sliders, and true-black ASCII canvas.*
 
 ---
 
